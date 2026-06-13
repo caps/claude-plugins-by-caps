@@ -18,18 +18,19 @@ claude plugins add board-paper-writer@caps-plugins
 
 | Plugin | Description |
 |---|---|
-| [board-paper-writer](board-paper-writer/) | Draft governance-grade board papers through collaborative Q&A and iterative refinement. Covers decision, discussion, noting, and assurance papers — structured around AICD, GGI, and Board Intelligence QDI best practices. |
-| [business-name-checker](business-name-checker/) | Generate Australian business name ideas and check availability across ASIC, domains, Etsy, and Instagram. Each check is optional — you choose what to search. |
+| [board-paper-writer](board-paper-writer/) | Draft governance-grade board papers through collaborative Q&A and iterative refinement. Covers decision, discussion, noting, and assurance papers - structured around AICD, GGI, and Board Intelligence QDI best practices. |
+| [business-name-checker](business-name-checker/) | Generate Australian business name ideas and check availability across ASIC, domains, Etsy, and Instagram. Each check is optional - you choose what to search. |
+| [hermes-tweet](hermes-tweet/) | Guide Hermes Agent X/Twitter plugin setup, read-first workflows, and approval-gated social actions. |
 
 ## What Are Claude Plugins?
 
-Plugins bundle skills, commands, and agents into reusable packages that extend how Claude works. They're primarily markdown — no code required. See the official docs:
+Plugins bundle skills, commands, and agents into reusable packages that extend how Claude works. They're primarily markdown - no code required. See the official docs:
 
-- [Create plugins](https://code.claude.com/docs/en/plugins) — how plugins work and how to build them
-- [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins) — browse and install from marketplaces
-- [Plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces) — create and distribute your own
-- [Plugins reference](https://code.claude.com/docs/en/plugins-reference) — full technical specification
-- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic's official open-source plugins
+- [Create plugins](https://code.claude.com/docs/en/plugins) - how plugins work and how to build them
+- [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins) - browse and install from marketplaces
+- [Plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces) - create and distribute your own
+- [Plugins reference](https://code.claude.com/docs/en/plugins-reference) - full technical specification
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Anthropic's official open-source plugins
 
 ## License
 
